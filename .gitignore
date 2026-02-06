@@ -1,0 +1,30 @@
+# Python Virtual Environment
+.venv/
+env/
+
+# Python compiled files
+__pycache__/
+*.py[cod]
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Log files
+*.log
+
+# OS generated files
+Thumbs.db
+.DS_Store
+
+# Build artifacts
+build/
+dist/
+
+# Local configuration files
+*.local
+*.env
